@@ -134,14 +134,13 @@ h1 .linha-2{
   box-shadow: 0 6px 0 #168a42, 0 12px 22px rgba(37,211,102,.28);
 }
 
-/* botão principal: maior e com efeito de saltar para chamar atenção */
+/* comprar online: maior, sem animação */
 .btn-comprar{
   background: linear-gradient(180deg, #ffb53d, var(--laranja));
   color: var(--azul-escuro);
   box-shadow: 0 6px 0 #b86e00, 0 12px 26px rgba(243,146,0,.4);
   font-size: clamp(17px, 4.8vw, 20px);
   min-height: 64px;
-  animation: saltar 2.4s ease-in-out infinite;
 }
 
 /* Mega da Virada: salta em vai e volta para dar ênfase */
@@ -161,11 +160,6 @@ h1 .linha-2{
   box-shadow: 0 6px 0 #003f75, 0 12px 22px rgba(0,92,169,.35);
 }
 .btn-maps svg{ fill: #fff; }
-
-@keyframes saltar{
-  0%, 100%{ transform: translateY(0) scale(1); }
-  50%{ transform: translateY(-5px) scale(1.02); }
-}
 
 /* VANTAGENS */
 .vantagens{
@@ -272,7 +266,7 @@ h1 .linha-2{
 }
 
 @media (prefers-reduced-motion: reduce){
-  .btn-comprar, .btn-virada, .zap-flutuante{ animation: none; }
+  .btn-virada, .zap-flutuante{ animation: none; }
   .btn, .zap-flutuante{ transition: none; }
   html{ scroll-behavior: auto; }
 }
