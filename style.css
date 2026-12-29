@@ -144,6 +144,17 @@ h1 .linha-2{
   animation: saltar 2.4s ease-in-out infinite;
 }
 
+/* Mega da Virada: salta em vai e volta para dar ênfase */
+.btn-virada{
+  font-size: clamp(17px, 4.8vw, 20px);
+  min-height: 70px;
+  animation: vai-e-volta 1.1s ease-in-out infinite;
+}
+@keyframes vai-e-volta{
+  0%, 100%{ transform: translateY(0) scale(1); }
+  50%{ transform: translateY(-8px) scale(1.06); }
+}
+
 .btn-maps{
   background: linear-gradient(180deg, #1f86e0, var(--azul-caixa));
   color: var(--branco);
@@ -261,7 +272,7 @@ h1 .linha-2{
 }
 
 @media (prefers-reduced-motion: reduce){
-  .btn-comprar, .zap-flutuante{ animation: none; }
+  .btn-comprar, .btn-virada, .zap-flutuante{ animation: none; }
   .btn, .zap-flutuante{ transition: none; }
   html{ scroll-behavior: auto; }
 }

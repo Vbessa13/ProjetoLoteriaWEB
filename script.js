@@ -1,8 +1,8 @@
-// Mostra o botão flutuante do WhatsApp quando o botão "Fale com nossos atendentes" sai da tela
+// Mostra o botão flutuante do WhatsApp quando o botão da Mega da Virada sai da tela
 document.addEventListener('DOMContentLoaded', () => {
   const zapFlutuante = document.querySelector('.zap-flutuante');
-  const botaoAtendente = document.querySelector('.botoes .btn-zap:nth-child(2)');
-  if (!zapFlutuante || !botaoAtendente) return;
+  const botaoVirada = document.querySelector('.botoes .btn-virada');
+  if (!zapFlutuante || !botaoVirada) return;
 
   if (!('IntersectionObserver' in window)) {
     zapFlutuante.classList.add('visivel');
@@ -13,5 +13,5 @@ document.addEventListener('DOMContentLoaded', () => {
     const passouDoBotao = !entrada.isIntersecting && entrada.boundingClientRect.top < 0;
     zapFlutuante.classList.toggle('visivel', passouDoBotao);
   });
-  observador.observe(botaoAtendente);
+  observador.observe(botaoVirada);
 });
